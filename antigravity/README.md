@@ -1,3 +1,3 @@
-# Weio site check for Google Antigravity
+# Weio site check for Google Antigravity (retired)
 
-Antigravity plugin manifest for the hosted Weio site check MCP server (`https://weio.ai/mcp`). The tool, limits and terms are described in the [main README](../README.md).
+This plugin is retired: the hosted server it used is switched off, so please don't install it. Full details, and how to remove it: [main README](../README.md).

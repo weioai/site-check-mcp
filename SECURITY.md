@@ -1,5 +1,3 @@
 # Security
 
-Report security problems with the hosted server at `https://weio.ai/mcp`, the `weio.ai` API, or this repository to **dev@weio.ai** with "security" in the subject. Please do not open a public issue for a vulnerability.
-
-We read every report, reply within two business days, and tell you when it is fixed. The server is read-only toward the websites it checks, refuses private networks, IP literals and non-standard ports, and stores API keys only as SHA-256 hashes.
+The hosted server this repository describes is switched off. To report a security problem with this repository or with weio.ai, email **support@weio.ai** with "security" in the subject; see [weio.ai/security](https://weio.ai/security). Please do not open a public issue for a vulnerability.

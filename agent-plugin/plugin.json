@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "weio-site-check",
-  "version": "1.3.0",
-  "description": "Check a website's HTTPS certificate and browser warnings through Weio's hosted MCP server.",
+  "version": "1.3.1",
+  "description": "Retired: the hosted Weio MCP server this used is switched off, so it no longer does anything.",
   "author": {
     "name": "Weio",
     "url": "https://weio.ai"
