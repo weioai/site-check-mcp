@@ -1,5 +1,5 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "weio-site-check",
-  "description": "Check a website's HTTPS certificate and browser warnings through Weio's hosted MCP server."
+  "description": "Retired: the hosted Weio MCP server this used is switched off, so it no longer does anything."
 }

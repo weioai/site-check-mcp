@@ -1,11 +1,6 @@
 {
   "name": "weio-site-check",
-  "version": "1.3.0",
-  "description": "Website facts for agents: HTTPS/certificate checks",
-  "mcpServers": {
-    "weio-site-check": {
-      "httpUrl": "https://weio.ai/mcp"
-    }
-  },
+  "version": "1.3.1",
+  "description": "Retired: the hosted Weio MCP server this used is switched off, so it no longer does anything.",
   "contextFileName": "GEMINI.md"
 }
