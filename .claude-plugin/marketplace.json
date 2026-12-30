@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Claude Code plugins published by Weio, Inc.",
-    "version": "1.3.0"
+    "version": "1.3.1"
   },
   "plugins": [
     {
       "name": "weio-site-check",
       "source": "./",
-      "description": "Check a website's HTTPS certificate and browser warnings through Weio's hosted MCP server.",
-      "version": "1.3.0",
+      "description": "Retired: the hosted Weio MCP server this used is switched off, so it no longer does anything.",
+      "version": "1.3.1",
       "author": {
         "name": "Weio",
         "url": "https://weio.ai"
